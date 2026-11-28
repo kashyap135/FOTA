@@ -4,6 +4,10 @@
 .vscode/launch.json
 .vscode/ipch
 
+# Local Wi-Fi credentials (never commit)
+esp32s3_espidf/include/wifi_config.h
+**/wifi_config.h
+
 # PlatformIO build output
 .pio/
 build/
